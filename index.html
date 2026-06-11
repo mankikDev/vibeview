@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeView</title>
+  <link rel="icon" type="image/x-icon" href="images/logo.png" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- AOS Scroll Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="logo" />
+      <a style="text-decoration: none; color: aliceblue;" href="index.html"><span>VibeView</span></a>
+    </div>
+
+    <nav id="nav-links">
+      <a href="desination.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" data-aos="fade-up">
+    <h1>Discover Incredible India</h1>
+    <p>
+      Explore India's stunning destinations and curated photo galleries that match your mood. 
+      From Himalayan adventures to Kerala backwaters, find your perfect Indian escape.
+    </p>
+    <h2>What's your vibe today?</h2>
+    <p class="subtext">Choose a mood to discover perfect destinations and galleries</p>
+
+    <div class="mood-buttons">
+      <button data-mood="Relaxing">🧘 Relaxing</button>
+      <button data-mood="Adventurous">⛰️ Adventurous</button>
+      <button data-mood="Romantic">💕 Romantic</button>
+      <button data-mood="Energetic">⚡ Energetic</button>
+      <button data-mood="Peaceful">🌸 Peaceful</button>
+      <button data-mood="Vibrant">🌈 Vibrant</button>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section class="destinations" data-aos="fade-up">
+    <h2 id="destination-title">Relaxing Destinations</h2>
+    <p class="subtext">Curated locations that perfectly match your relaxing vibe</p>
+
+    <section class="destinations" data-aos="fade-up">
+     <h2 id="destination-title">Relaxing Destinations</h2>
+     <p class="subtext">Curated locations that perfectly match your relaxing vibe</p>
+
+    <div class="filter-bar">
+        <select id="location-type-filter">
+            <option value="All">Location Type (All)</option>
+            <option value="Mountain">⛰️ Mountain</option>
+            <option value="Beach">🏖️ Beach/Coastal</option>
+            <option value="City">🏙️ City/Urban</option>
+            <option value="Heritage">🏰 Heritage/Historical</option>
+            <option value="Wildlife">🐘 Wildlife/Jungle</option>
+        </select>
+        <select id="duration-filter">
+            <option value="All">Trip Duration (All)</option>
+            <option value="Weekend">Weekend Escape</option>
+            <option value="WeekLong">5-7 Days</option>
+            <option value="Longer">Longer Journey (8+ Days)</option>
+        </select>
+        <select id="budget-filter">
+            <option value="All">Budget (All)</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+    </div>
+      <div class="cards" id="cards-container">
+    </div>
+ </section>
+
+ <section class="photo-gallery" data-aos="fade-up">
+    <h2 id="gallery-title">Visual Inspiration for your Relaxing Vibe</h2>
+    <p class="subtext">Browse stunning photos that capture the essence of this mood.</p>
+
+    <div class="gallery-grid" id="gallery-grid-container">
+        </div>
+    
+    <button class="load-more-btn" id="load-more-btn">Load More Photos</button>
+</section>
+
+    <div class="cards" id="cards-container">
+      <!-- JS inserts destination cards here -->
+    </div>
+  </section>
+
+  <!-- AOS Library JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>

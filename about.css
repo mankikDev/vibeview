@@ -1,0 +1,311 @@
+/* about.css (Append the following code) */
+
+.section-subtext {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- 3. Tech Stack Section --- */
+.tech-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #e0f7fa; /* Light blue background for tech focus */
+}
+
+.tech-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tech-item {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    transition: transform 0.3s;
+    border-top: 5px solid #005bea;
+}
+
+.tech-item i {
+    font-size: 2.5rem;
+    color: #005bea;
+    margin-bottom: 15px;
+}
+
+.tech-item h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* --- 4. Community & Safety Section --- */
+.community-section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.community-points {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 900px;
+    margin: 2rem auto 0;
+}
+
+.community-item {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    width: 350px;
+    border-left: 5px solid #4CAF50; /* Green accent for safety/community */
+}
+
+.community-item i {
+    font-size: 2rem;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.community-item h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* --- 6. Contact Section --- */
+.contact-section {
+    background: #f0f4f8;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.contact-details {
+    margin-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.contact-details p {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.outline-button {
+    background: transparent;
+    border: 2px solid #005bea;
+    color: #005bea;
+    margin-top: 1.5rem;
+}
+.outline-button:hover {
+    background: #005bea;
+    color: white;
+}
+
+/* ... existing styles for .about-hero, .team-section, etc. remain here ... */
+
+/* --- Interactive Philosophy Section --- */
+
+.philosophy-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.philosophy-section h2 {
+    color: #003366;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+
+.philosophy-tabs {
+    /* Ensures buttons are side-by-side and centered */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.tab-button {
+    /* Base style for inactive buttons */
+    background: #f0f4f8; 
+    color: #444;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    font-weight: 500; /* Standardize font weight */
+}
+
+.tab-button:hover {
+    background: #e0e6ed;
+}
+
+.tab-button.active {
+    /* Style for the currently selected/active tab */
+    background: #00c6fb; /* Use the vibrant blue color */
+    color: white;
+    border-color: #00c6fb;
+    transform: scale(1.05); /* Interactive scaling */
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 198, 251, 0.4); /* Stronger shadow accent */
+}
+
+.tab-content-container {
+    /* Container for all content blocks */
+    background: white;
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    min-height: 150px; /* Prevents layout jump when content changes */
+    overflow: hidden; /* Ensures content stays within bounds */
+}
+
+.tab-content {
+    /* Default state: Hides all content blocks */
+    display: none;
+    animation: fadeIn 0.5s ease-in-out; /* Apply animation for smooth switch */
+}
+
+.tab-content.active {
+    /* Only shows the active content block */
+    display: block;
+}
+
+.tab-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 1rem; /* Spacing between paragraphs */
+}
+
+/* Ensure the fadeIn keyframes are present in your style.css for the animation to work */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* about.css (Append the following modal styles) */
+
+/* --- Modal (Popup) Styles --- */
+
+/* The Modal (background) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 100; /* Sit on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.6); /* Black w/ opacity */
+    padding-top: 60px;
+    animation: fadeInModal 0.3s;
+}
+
+/* Modal Content/Box */
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* 5% from the top and centered */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 90%; 
+    max-width: 500px;
+    position: relative;
+    animation: slideInModal 0.4s ease-out;
+}
+
+.modal-content h2 {
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* The Close Button */
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+/* Form Styling */
+.modal-content form label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #005bea;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.modal-content form input[type="text"],
+.modal-content form input[type="email"],
+.modal-content form select,
+.modal-content form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /* Crucial for padding/border within width */
+    font-family: inherit;
+}
+
+.modal-content form textarea {
+    resize: vertical;
+}
+
+.modal-content .cta-button {
+    /* Reuses the style from the existing CTA button */
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/* Modal Animations */
+@keyframes fadeInModal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInModal {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

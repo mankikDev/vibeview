@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="detail-page-title">VibeView | Destination</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    <link rel="stylesheet" href="style.css" /> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+    <!-- Using inline style block for destination-specific CSS (Best to move to style.css later) -->
+    <style>
+        /* Detail Page Specific Styles */
+        .detail-hero {
+            position: relative;
+            height: 60vh; /* Taller hero section */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding: 4rem;
+            color: white;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7); /* Stronger shadow for readability */
+        }
+        .detail-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Vibrant gradient overlay that fades into the background image */
+            background: linear-gradient(to top, rgba(0, 40, 80, 0.9) 0%, rgba(0, 40, 80, 0.5) 40%, rgba(0, 0, 0, 0.1) 100%);
+            z-index: 1;
+        }
+        .detail-content {
+            z-index: 2;
+            text-align: left;
+        }
+        .detail-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+        .detail-meta {
+            font-size: 1.5rem;
+            font-weight: 400;
+            padding: 5px 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* Content Sections */
+        .detail-sections {
+            display: flex;
+            gap: 4rem; /* Increased spacing */
+            max-width: 1300px;
+            margin: -50px auto 3rem; /* Lift content slightly over the hero bottom */
+            padding: 0 3rem;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 5;
+        }
+        .main-info {
+            flex: 2;
+            min-width: 300px;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .map-section {
+            flex: 1;
+            min-width: 300px;
+        }
+        .map-placeholder {
+            height: 350px;
+            background-color: #f0f4f8; /* Lighter background */
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Typography and Buttons */
+        .back-btn {
+            background: #005bea;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            padding: 10px 25px;
+            cursor: pointer;
+            margin-bottom: 2rem;
+            transition: background 0.3s;
+            text-decoration: none; /* Make sure it looks like a button */
+            display: inline-block;
+        }
+        .back-btn:hover {
+            background: #004ac2;
+        }
+        .main-info h2 {
+            font-size: 2rem;
+            color: #003366;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f0f4f8;
+            padding-bottom: 10px;
+        }
+        .main-info h3 {
+            font-size: 1.5rem;
+            color: #005bea;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .detail-essentials li {
+            font-size: 1.1rem;
+            padding: 5px 0;
+            border-bottom: 1px dotted #ddd;
+        }
+        .detail-essentials strong {
+            display: inline-block;
+            width: 150px; /* Aligns the data nicely */
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .detail-hero {
+                height: 40vh;
+                padding: 2rem;
+            }
+            .detail-content h1 {
+                font-size: 2.5rem;
+            }
+            .detail-sections {
+                margin: 2rem auto;
+                padding: 0 1rem;
+                flex-direction: column;
+            }
+            .main-info, .map-section {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar (Copy from index.html) -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="logo" />
+            <a style="text-decoration: none; color: aliceblue;" href="index.html"><span>VibeView</span></a>
+        </div>
+        <nav id="nav-links">
+            <a href="index.html">Destinations</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+        </nav>
+        
+    </header>
+
+    <!-- Destination Detail Hero Section (Dynamic Background) -->
+    <section class="detail-hero" id="detail-hero">
+        <div class="detail-content" data-aos="fade-right">
+            <h1 id="detail-name"></h1>
+            <p class="detail-meta" id="detail-meta"></p>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="detail-sections">
+        <div class="main-info" data-aos="fade-up">
+            <a href="index.html" class="back-btn">← Back to Vibe Selection</a>
+            
+            <h2>The Vibe Breakdown</h2>
+            <p id="detail-description" style="line-height: 1.8; color: #444; margin-bottom: 2rem;"></p>
+
+            <h3>Travel Essentials</h3>
+            <ul id="detail-essentials" class="detail-essentials">
+                <!-- Details like Budget, Duration will go here -->
+            </ul>
+        </div>
+
+        <div class="map-section" data-aos="fade-up" data-aos-delay="200">
+            <h2 style="color: #003366;">Location & Map</h2>
+            <div class="map-placeholder">
+                <p>Interactive Map View</p>
+            </div>
+            
+            <h3 style="margin-top: 20px;">Local Vibe Experiences</h3>
+            <ul id="local-experiences" class="detail-essentials">
+                <li style="border-bottom: none;">
+                    <strong style="color: #4CAF50;">Activity 1:</strong> Sunrise Trek at Local Peak
+                </li>
+                <li style="border-bottom: none;">
+                    <strong style="color: #4CAF50;">Activity 2:</strong> Try Authentic Street Food
+                </li>
+                <li style="border-bottom: none;">
+                    <strong style="color: #4CAF50;">Activity 3:</strong> Visit the Oldest Temple
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- AOS Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    
+    <!-- New Script for Detail Page Logic -->
+    <script src="destination.js"></script>
+</body>
+</html>

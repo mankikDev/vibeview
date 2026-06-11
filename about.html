@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeView | About Us</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    <link rel="stylesheet" href="style.css" /> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="logo" />
+            <a style="text-decoration: none; color: aliceblue;" href="index.html"><span>VibeView</span></a>
+        </div>
+        <nav id="nav-links">
+            <a href="index.html">Destinations</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html" class="active-nav">About</a>
+        </nav>
+        
+    </header>
+
+    <section class="about-hero" data-aos="fade-up">
+        <h1>Connecting Emotion to Exploration</h1>
+        <p>VibeView was founded on a simple idea: that your next great adventure should start with **how you want to feel**.</p>
+        <a href="index.html" class="cta-button">Find Your Vibe Now →</a>
+    </section>
+    
+    <section class="philosophy-section">
+        <h2 data-aos="fade-up">Our Core Philosophy</h2>
+        <div class="philosophy-tabs" data-aos="fade-up" data-aos-delay="100">
+            <button class="tab-button active" data-tab="emotion">🎯 Emotion First</button>
+            <button class="tab-button" data-tab="visual">📸 Visual Immersion</button>
+            <button class="tab-button" data-tab="discovery">🔍 Effortless Discovery</button>
+        </div>
+
+        <div class="tab-content-container" data-aos="fade-up" data-aos-delay="200">
+            <div class="tab-content active" id="emotion">
+                <p>We filter the chaos of travel planning down to one essential question: **"What is your vibe?"** Whether you're seeking the solitude of a **Peaceful** mountain retreat or the buzz of a **Vibrant** city, your mood guides the map. We match destinations not just by location, but by emotional resonance.</p>
+            </div>
+            <div class="tab-content" id="visual">
+                <p>Photography is the heart of inspiration. Our platform pairs destinations with curated photo galleries, offering an immersive visual preview. See the destination, feel the mood, and find the perfect backdrop for your story before you even book your flight.</p>
+            </div>
+            <div class="tab-content" id="discovery">
+                <p>No more endless scrolling through travel blogs. By combining mood-based filtering with practical details like budget and location type, we drastically reduce your search time. VibeView makes discovering your perfect escape quick, intuitive, and deeply satisfying.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-section">
+        <h2 data-aos="fade-up">🛠️ The VibeView Tech Stack</h2>
+        <p class="section-subtext" data-aos="fade-up" data-aos-delay="50">Built for speed, responsiveness, and seamless vibe matching.</p>
+        <div class="tech-grid">
+            <div class="tech-item" data-aos="fade-right">
+                <i class="fab fa-html5"></i>
+                <h3>Frontend: HTML/CSS/JS</h3>
+                <p>Designed as a modern, responsive Single Page Application (SPA) utilizing vanilla JavaScript for lightning-fast mood filtering and smooth CSS transitions.</p>
+            </div>
+            <div class="tech-item" data-aos="fade-right" data-aos-delay="100">
+                <i class="fas fa-database"></i>
+                <h3>Data Mapping & Tagging</h3>
+                <p>Uses a highly-structured JSON data model to cross-reference location features (e.g., "seclusion," "urban density") with emotional tags for accurate vibe matching.</p>
+            </div>
+            <div class="tech-item" data-aos="fade-right" data-aos-delay="200">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location Services</h3>
+                <p>Future-proofed for easy integration with map APIs (like Google Maps) to provide real-time directions and proximity searching for local vibe spots.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="community-section">
+        <h2 data-aos="fade-up">💖 Community & Content Integrity</h2>
+        <div class="community-points">
+            <div class="community-item" data-aos="zoom-in">
+                <i class="fas fa-users"></i>
+                <h3>User Contributions</h3>
+                <p>We encourage user photo submissions to keep our galleries authentic and fresh, reflecting real traveler experiences across India.</p>
+            </div>
+            <div class="community-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Vibe Quality Check</h3>
+                <p>Every featured destination and photo is manually reviewed to ensure it aligns with the stated mood, preventing misleading or unsafe recommendations.</p>
+            </div>
+        </div>
+    </section>
+
+   <!-- <section class="team-section">
+        <h2 data-aos="fade-up">Meet the VibeView Creators</h2>
+        <div class="team-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member" data-aos="zoom-in">
+                <img src="images/team/creator1.jpg" alt="Team Member 1" />
+                <h3>Alex Vibe Finder</h3>
+                <p>Founder & Chief Vibe Architect</p>
+            </div>
+            <div class="team-member" data-aos="zoom-in" data-aos-delay="150">
+                <img src="images/team/creator2.jpg" alt="Team Member 2" />
+                <h3>Sam Image Curator</h3>
+                <p>Lead UX/Gallery Designer</p>
+            </div>
+            <div class="team-member" data-aos="zoom-in" data-aos-delay="200">
+                <img src="images/team/creator3.jpg" alt="Team Member 3" />
+                <h3>Chris Code Crafter</h3>
+                <p>Backend & Data Specialist</p>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="contact-section">
+        <h2 data-aos="fade-up">✉️ Get in Touch</h2>
+        <p data-aos="fade-up" data-aos-delay="50">We love hearing about your best vibes and finding new destinations!</p>
+        <div class="contact-details" data-aos="fade-up" data-aos-delay="100">
+            <p><strong>General Inquiries:</strong> info@vibeview.com</p>
+            <p><strong>Press & Media:</strong> press@vibeview.com</p>
+            <a href="#" class="cta-button outline-button">Submit Feedback</a>
+        </div>
+    </section>
+
+    <div id="feedbackModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Tell Us Your Vibe! 💬</h2>
+            <p>Your feedback helps us match vibes better. What can we improve?</p>
+            <form id="feedbackForm">
+                <label for="feedbackName">Name (Optional)</label>
+                <input type="text" id="feedbackName" name="name">
+                
+                <label for="feedbackEmail">Email (Optional, for follow-up)</label>
+                <input type="email" id="feedbackEmail" name="email">
+
+                <label for="feedbackType">Feedback Type</label>
+                <select id="feedbackType" name="type" required>
+                    <option value="Suggestion">Suggestion/Idea</option>
+                    <option value="Bug">Bug Report</option>
+                    <option value="Vibe">New Vibe/Destination Request</option>
+                    <option value="General">General Feedback</option>
+                </select>
+
+                <label for="feedbackText">Your Feedback (Required)</label>
+                <textarea id="feedbackText" name="feedback" rows="4" required></textarea>
+
+                <button type="submit" class="cta-button">Send Feedback</button>
+            </form>
+        </div>
+    </div>
+    </body>
+</html>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    
+    <script src="about.js"></script>
+</body>
+</html>
